@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1144,
+  "structure": "umbrella",
+  "slug": "toowoombaretainingwalls-162",
+  "project": "retaining-wall-builders-toowoomba-council-and-approvals-c601511",
+  "parent_t1_ref": "toowoombaretainingwalls-014",
+  "node_role": "buffer",
+  "money_target": "toowoombaretainingwalls.com.au",
+  "primary_kw": "retaining wall builders toowoomba council and approvals",
+  "intended_url": "https://aumedia.neocities.org/retaining-wall-builders-toowoomba-council-and-approvals-c601511/",
+  "tier": "T2",
+  "writeback_nonce": "c21f0f890f2a89d0",
+  "links": [
+    {
+      "target_url": "https://s3.ap-southeast-2.amazonaws.com/toowoombaretainingwalls-014/retaining-wall-builders-toowoomba.html",
+      "anchor": "Retaining Wall Builders Toowoomba: Practical Site Checks",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
